@@ -15,8 +15,8 @@ Senior Manager of Production at **Sewing Thread Textile**, Karachi — passionat
 
 #### 📫 Connect
 - 📍 Karachi, Pakistan
-- #### 📊 GitHub Stats
+
+#### 📊 GitHub Stats
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=kjilani83-pixel&show_icons=true&include_all_commits=true&count_private=true&theme=default&hide_border=true" alt="Kamran's GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kjilani83-pixel&layout=compact&hide_border=true" alt="Top Languages" height="165" />
+  <img src="https://streak-stats.demolab.com?user=kjilani83-pixel&hide_border=true" alt="GitHub Streak" height="165" />
 </p>
