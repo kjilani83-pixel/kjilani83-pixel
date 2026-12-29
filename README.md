@@ -1,6 +1,6 @@
 ### Assalam-o-Alaikum! I'm Kamran Jilani 👋
 
-Senior Manager of Production at **Soorty Enterprises (Unit 16)**, Karachi — passionate about **automation, Python trading bots, and AI-driven web applications**.
+Senior Manager of Production at **Sewing Thread Textile**, Karachi — passionate about **automation, Python trading bots, and AI-driven web applications**.
 
 #### 🚀 What I Build
 - **Automated Trading Systems:** Hybrid PSX Shariah-compliant EOD & intraday scanners using Python, GitHub Actions, and Telegram alerts.
