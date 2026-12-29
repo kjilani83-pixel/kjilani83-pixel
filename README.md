@@ -1,16 +1,17 @@
-## Hi there 👋
+### Assalam-o-Alaikum! I'm Kamran Jilani 👋
 
-<!--
-**kjilani83-pixel/kjilani83-pixel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Manager of Production at **Soorty Enterprises (Unit 16)**, Karachi — passionate about **automation, Python trading bots, and AI-driven web applications**.
 
-Here are some ideas to get you started:
+#### 🚀 What I Build
+- **Automated Trading Systems:** Hybrid PSX Shariah-compliant EOD & intraday scanners using Python, GitHub Actions, and Telegram alerts.
+- **Web Applications:** Portfolio trackers and workflow tools built with modern AI-assisted platforms (Lovable, Replit, Firebase).
+- **Industrial Operations:** Quality assurance analytics, warehouse ageing SOPs, and production process optimization.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🛠️ Tools & Stack
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=github-actions&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
+![Telegram](https://img.shields.io/badge/Telegram%20Bots-26A5E4?style=flat&logo=telegram&logoColor=white)
+
+#### 📫 Connect
+- 📍 Karachi, Pakistan
